@@ -439,6 +439,22 @@
       "tags": [
         "WebUI"
       ]
+    },
+    {
+      "id": "ani-rss-plugin-webui-tahoe",
+      "name": "Tahoe WebUI",
+      "author": "k2rr",
+      "description": "一湖光影，四季新番。为 ANI-RSS 重新设计的 macOS 风格界面，把最动人的色彩留给番剧。",
+      "owner": "k2rr",
+      "repo": "ani-rss-webui-tahoe",
+      "version": "1.0.0",
+      "filename": "ani-rss-plugin-webui-tahoe.jar",
+      "minVersion": "4.1.7",
+      "type": "webui",
+      "homepage": "https://github.com/k2rr/ani-rss-webui-tahoe",
+      "tags": [
+        "WebUI"
+      ]
     }
   ]
 }
